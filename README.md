@@ -112,8 +112,8 @@ Resources I'm using to learn:
 ## 📧 Contact
 
 If you have suggestions, feedback, or want to collaborate:
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@dev-kant-kumar](https://github.com/dev-kant-kumar)
+- Email: dev.techdeveloper@gmail.com
 
 ## 📜 License
 
