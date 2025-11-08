@@ -125,6 +125,9 @@
   <data name="textBox4.Font" type="System.Drawing.Font, System.Drawing">
     <value>Segoe UI Semibold, 18pt, style=Bold</value>
   </data>
+  <data name="textBox4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>112, 447</value>
+  </data>
   <data name="textBox4.Size" type="System.Drawing.Size, System.Drawing">
     <value>329, 64</value>
   </data>
@@ -10742,6 +10745,9 @@
         ycDfBX/2sr8r+FvW//Uf3OeydWYVFb0AAAAASUVORK5CYII=
 </value>
   </data>
+  <data name="pictureBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>160, 234</value>
+  </data>
   <data name="pictureBox1.Size" type="System.Drawing.Size, System.Drawing">
     <value>200, 191</value>
   </data>
@@ -10749,16 +10755,16 @@
     <value>StretchImage</value>
   </data>
   <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="linkLabel2.AutoSize" type="System.Boolean, mscorlib">
+  <data name="linkLabelSignUp.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="linkLabel2.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="linkLabelSignUp.Font" type="System.Drawing.Font, System.Drawing">
     <value>Dubai Medium, 8.999999pt, style=Bold</value>
   </data>
-  <data name="linkLabel2.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="linkLabelSignUp.Size" type="System.Drawing.Size, System.Drawing">
     <value>93, 40</value>
   </data>
-  <data name="linkLabel2.Text" xml:space="preserve">
+  <data name="linkLabelSignUp.Text" xml:space="preserve">
     <value>Signup</value>
   </data>
   <data name="label3.AutoSize" type="System.Boolean, mscorlib">
@@ -10773,50 +10779,50 @@
   <data name="label3.Text" xml:space="preserve">
     <value>Don't have an account</value>
   </data>
-  <data name="linkLabel1.AutoSize" type="System.Boolean, mscorlib">
+  <data name="linkLabelForgotPassword.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="linkLabel1.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="linkLabelForgotPassword.Size" type="System.Drawing.Size, System.Drawing">
     <value>188, 32</value>
   </data>
-  <data name="linkLabel1.Text" xml:space="preserve">
+  <data name="linkLabelForgotPassword.Text" xml:space="preserve">
     <value>Forgot Password</value>
   </data>
-  <data name="textBox3.MaxLength" type="System.Int32, mscorlib">
+  <data name="txtPassword.MaxLength" type="System.Int32, mscorlib">
     <value>16</value>
   </data>
-  <data name="textBox3.PasswordChar" type="System.Char, mscorlib" xml:space="preserve">
+  <data name="txtPassword.PasswordChar" type="System.Char, mscorlib" xml:space="preserve">
     <value>*</value>
   </data>
-  <data name="textBox3.PlaceholderText" xml:space="preserve">
+  <data name="txtPassword.PlaceholderText" xml:space="preserve">
     <value>Password</value>
   </data>
-  <data name="textBox3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>690, 39</value>
+  <data name="txtPassword.Size" type="System.Drawing.Size, System.Drawing">
+    <value>668, 39</value>
   </data>
-  <data name="textBox2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>141, 269</value>
-  </data>
-  <data name="textBox2.MaxLength" type="System.Int32, mscorlib">
+  <data name="txtUsername.MaxLength" type="System.Int32, mscorlib">
     <value>100</value>
   </data>
-  <data name="textBox2.PlaceholderText" xml:space="preserve">
+  <data name="txtUsername.PlaceholderText" xml:space="preserve">
     <value>Username</value>
   </data>
-  <data name="textBox2.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="txtUsername.Size" type="System.Drawing.Size, System.Drawing">
     <value>675, 39</value>
   </data>
-  <data name="textBox2.TabIndex" type="System.Int32, mscorlib">
-    <value>4</value>
+  <data name="txtUsername.Text" xml:space="preserve">
+    <value>Enter Password</value>
   </data>
-  <data name="button1.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="btnLogin.Font" type="System.Drawing.Font, System.Drawing">
     <value>Tahoma, 12pt</value>
   </data>
-  <data name="button1.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="btnLogin.Size" type="System.Drawing.Size, System.Drawing">
     <value>675, 70</value>
   </data>
-  <data name="button1.Text" xml:space="preserve">
+  <data name="btnLogin.Text" xml:space="preserve">
     <value>Login</value>
+  </data>
+  <data name="btnLogin.TextImageRelation" type="System.Windows.Forms.TextImageRelation, System.Windows.Forms">
+    <value>TextAboveImage</value>
   </data>
   <data name="label2.Font" type="System.Drawing.Font, System.Drawing">
     <value>Segoe UI Semibold, 12pt, style=Bold</value>
@@ -10825,7 +10831,7 @@
     <value>NoControl</value>
   </data>
   <data name="label2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>141, 339</value>
+    <value>131, 340</value>
   </data>
   <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
     <value>157, 45</value>
@@ -10861,13 +10867,16 @@
     <value>Admin Login</value>
   </data>
   <data name="splitContainer1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1357, 820</value>
+    <value>1653, 920</value>
   </data>
   <data name="splitContainer1.SplitterDistance" type="System.Int32, mscorlib">
-    <value>452</value>
+    <value>550</value>
   </data>
   <data name="$this.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1653, 920</value>
   </data>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>

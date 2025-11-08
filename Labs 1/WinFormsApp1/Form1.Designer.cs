@@ -32,12 +32,12 @@
             splitContainer1 = new SplitContainer();
             textBox4 = new TextBox();
             pictureBox1 = new PictureBox();
-            linkLabel2 = new LinkLabel();
+            linkLabelSignUp = new LinkLabel();
             label3 = new Label();
-            linkLabel1 = new LinkLabel();
-            textBox3 = new TextBox();
-            textBox2 = new TextBox();
-            button1 = new Button();
+            linkLabelForgotPassword = new LinkLabel();
+            txtPassword = new TextBox();
+            txtUsername = new TextBox();
+            btnLogin = new Button();
             label2 = new Label();
             label1 = new Label();
             textBox1 = new TextBox();
@@ -65,12 +65,12 @@
             // 
             resources.ApplyResources(splitContainer1.Panel2, "splitContainer1.Panel2");
             splitContainer1.Panel2.BackColor = Color.White;
-            splitContainer1.Panel2.Controls.Add(linkLabel2);
+            splitContainer1.Panel2.Controls.Add(linkLabelSignUp);
             splitContainer1.Panel2.Controls.Add(label3);
-            splitContainer1.Panel2.Controls.Add(linkLabel1);
-            splitContainer1.Panel2.Controls.Add(textBox3);
-            splitContainer1.Panel2.Controls.Add(textBox2);
-            splitContainer1.Panel2.Controls.Add(button1);
+            splitContainer1.Panel2.Controls.Add(linkLabelForgotPassword);
+            splitContainer1.Panel2.Controls.Add(txtPassword);
+            splitContainer1.Panel2.Controls.Add(txtUsername);
+            splitContainer1.Panel2.Controls.Add(btnLogin);
             splitContainer1.Panel2.Controls.Add(label2);
             splitContainer1.Panel2.Controls.Add(label1);
             splitContainer1.Panel2.Controls.Add(textBox1);
@@ -92,12 +92,12 @@
             pictureBox1.Name = "pictureBox1";
             pictureBox1.TabStop = false;
             // 
-            // linkLabel2
+            // linkLabelSignUp
             // 
-            resources.ApplyResources(linkLabel2, "linkLabel2");
-            linkLabel2.LinkColor = Color.Purple;
-            linkLabel2.Name = "linkLabel2";
-            linkLabel2.TabStop = true;
+            resources.ApplyResources(linkLabelSignUp, "linkLabelSignUp");
+            linkLabelSignUp.LinkColor = Color.Purple;
+            linkLabelSignUp.Name = "linkLabelSignUp";
+            linkLabelSignUp.TabStop = true;
             // 
             // label3
             // 
@@ -105,31 +105,33 @@
             label3.ForeColor = Color.Indigo;
             label3.Name = "label3";
             // 
-            // linkLabel1
+            // linkLabelForgotPassword
             // 
-            resources.ApplyResources(linkLabel1, "linkLabel1");
-            linkLabel1.LinkColor = Color.Indigo;
-            linkLabel1.Name = "linkLabel1";
-            linkLabel1.TabStop = true;
+            resources.ApplyResources(linkLabelForgotPassword, "linkLabelForgotPassword");
+            linkLabelForgotPassword.LinkColor = Color.Indigo;
+            linkLabelForgotPassword.Name = "linkLabelForgotPassword";
+            linkLabelForgotPassword.TabStop = true;
             // 
-            // textBox3
+            // txtPassword
             // 
-            resources.ApplyResources(textBox3, "textBox3");
-            textBox3.Name = "textBox3";
+            resources.ApplyResources(txtPassword, "txtPassword");
+            txtPassword.Name = "txtPassword";
+            txtPassword.TextChanged += txtPassword_TextChanged;
             // 
-            // textBox2
+            // txtUsername
             // 
-            resources.ApplyResources(textBox2, "textBox2");
-            textBox2.Name = "textBox2";
+            resources.ApplyResources(txtUsername, "txtUsername");
+            txtUsername.Name = "txtUsername";
+            txtUsername.TextChanged += txtUsername_TextChanged;
             // 
-            // button1
+            // btnLogin
             // 
-            resources.ApplyResources(button1, "button1");
-            button1.BackColor = Color.DarkSlateBlue;
-            button1.ForeColor = Color.White;
-            button1.Name = "button1";
-            button1.UseVisualStyleBackColor = false;
-            button1.Click += button1_Click;
+            resources.ApplyResources(btnLogin, "btnLogin");
+            btnLogin.BackColor = Color.DarkSlateBlue;
+            btnLogin.ForeColor = Color.White;
+            btnLogin.Name = "btnLogin";
+            btnLogin.UseVisualStyleBackColor = false;
+            btnLogin.Click += btnLogin_Click;
             // 
             // label2
             // 
@@ -156,9 +158,9 @@
             // 
             resources.ApplyResources(this, "$this");
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.Turquoise;
+            BackColor = Color.White;
             Controls.Add(splitContainer1);
-            ForeColor = SystemColors.MenuHighlight;
+            ForeColor = Color.Transparent;
             FormBorderStyle = FormBorderStyle.None;
             Name = "Form1";
             TransparencyKey = Color.Black;
@@ -179,11 +181,11 @@
         private TextBox textBox1;
         private Label label1;
         private Label label2;
-        private Button button1;
-        private TextBox textBox3;
-        private TextBox textBox2;
-        private LinkLabel linkLabel1;
-        private LinkLabel linkLabel2;
+        private Button btnLogin;
+        private TextBox txtPassword;
+        private TextBox txtUsername;
+        private LinkLabel linkLabelForgotPassword;
+        private LinkLabel linkLabelSignUp;
         private Label label3;
         private TextBox textBox4;
         private PictureBox pictureBox1;
